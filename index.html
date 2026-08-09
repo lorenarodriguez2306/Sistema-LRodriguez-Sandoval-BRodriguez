@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema super waos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>° ADOPCION DE MASCOTAS °</h1>
+
+<div class="caja-superior">
+
+  <div class="seccion-registros">
+
+     <h2>Registro</h2>
+
+       <div class="campo-nombre">
+          Nombre de la mascota:
+           <input type="text" id="nombreMascota" placeholder="Ej: Pablito">
+       </div>
+
+       <div class="campo-edad">
+          Edad de la mascota:
+           <input type="text" id="edadMascota" placeholder="Ej: 2 años">
+       </div>
+
+       <div class="campo-especie">
+          Especie:
+          <div class="seleccion-especie">
+            <select id="especieMascota">
+              <option value="perro">Perro</option>
+              <option value="gato">Gato</option>
+              <option value="roedor">Roedor</option>
+              <option value="ave">Ave</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+       </div>
+
+    <button id="botonRegistrar">Agregar</button>
+
+  </div>
+
+  <section class="seccion-adopcion">
+      <div class="adopcion">
+         <h3>EN ADOPCION</h3>
+
+         <div class="tabla-adopcion">
+            <div id="lista-adopcion"></div>
+         </div>
+      </div>
+
+      <div class="adoptados">
+         <h3>FELICES EN UN HOGAR!</h3>
+         <div class="tabla-adopcion">
+            <div id="lista-adoptados"></div>
+         </div>
+      </div>
+  </section>
+
+</div>
+
+  <h2>ADOPTANTES</h2>
+
+    <div class="registro-adoptantes">
+        <div class="fila-reg-adopt">
+
+            <div class="casilla">
+               Nombre:
+            <input type="text" id="nombrePersona" placeholder="Ej: Laura">
+            </div>
+
+            <div class="casilla">
+               Celular:
+            <input type="text" id="celularPersona" placeholder="Ej: 261666666">
+            </div>
+
+            <div class="casilla">
+               Por adoptar:
+            <select id="mascotaElegida">
+                <option value=""></option>
+            </select>
+            </div>
+
+            <div class="casilla">
+               <button id="guardarAdoptante">Guardar</button>
+            </div>
+        </div>
+     </div>
+
+    <div class="tabla-adoptantes">
+        <div class="fila-datos">
+            <div class="casilla">Nombre</div>
+            <div class="casilla">Celular</div>
+            <div class="casilla">Por adoptar</div>
+            <div class="casilla">Confirmacion</div>
+        </div>
+     </div>
+    <script src="script.js"></script>
+</body>
+</html>

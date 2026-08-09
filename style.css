@@ -1,0 +1,147 @@
+body {
+    font-family:Arial, sans-serif;
+    background-color: #f1d0e9;
+    color: #2a3d30;
+    padding: 30px;
+}
+
+.caja-superior {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin-bottom: 40px;
+}
+
+.seccion-registros {
+    background-color: white;
+    padding: 20px;
+    border-radius: 18px;
+    border-style:double;
+    border-width: 12px;
+    border-color: #e0aac0;
+}
+
+.seccion-adopcion {
+    flex: 1;
+    display: flex;
+    gap: 25px;
+}
+
+.adopcion, .adoptados {
+    background-color: white;
+    padding: 5px;
+    border: 2px solid #c08ca1;
+    border-radius: 8px;
+    width: 100%;
+}
+
+h1 {
+    text-align: center;
+    color: #141d19;
+    padding-bottom: 10px;
+}
+
+h2 {
+    font-family:'Trebuchet MS', Arial, sans-serif;
+    text-align: center;
+    color: #ffffff;
+    padding-bottom: 6px;
+    margin-top: 30px;
+    background-color: #a15c6d;
+    border-radius: 5px;
+    max-width: 250px;
+}
+
+h3 {
+    font-family:'Trebuchet MS', Arial, sans-serif;
+    text-align: center;
+    color: #ffffff;
+    margin: 1px;
+    padding-bottom: 6px;
+    background-color: #ac6c7c;
+    border-radius: 5px;
+    max-width: 500px;
+}
+
+.campo-nombre, .campo-edad, .campo-especie {
+    margin-bottom: 15px;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    max-width: 220px;
+    gap: 5px;
+}
+
+input[type="text"], select {
+    padding: 4px;
+    border: 1px solid #4b252b;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#botonRegistrar {
+    color: #ffffff;
+    padding: 10px;
+    border-radius: 5px;
+    border: solid 1px #976068;
+    font-size: 18px;
+    background-color: #d893ac;
+    cursor: pointer;
+    min-width: 220px;
+}
+
+.tabla-adopcion {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 3px;
+    min-height: 300px;
+    max-width: 300px;
+}
+
+.fila-reg-adopt{
+    display: flex;
+    background-color: #b47f91;
+    color: #ffffff;
+    font-weight: bold;
+    min-height: 20px;
+}
+
+.registro-adoptantes {
+    border: 2px solid #744356;
+    border-radius: 3px;
+}
+
+#guardarAdoptante {
+    color: #ffffff;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 20px;
+    background-color: #d893ac;
+    cursor: pointer;
+    min-width: 250px;
+    max-width: 250px;
+}
+
+.tabla-adoptantes {
+    background-color: #ffffff;
+    border: 3px solid #8a596d;
+    border-radius: 3px;
+    overflow: hidden;
+    margin-top: 15px;
+}
+
+.fila-datos {
+    display: flex;
+    background-color: #b47f91;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.casilla {
+    flex: 1;
+    padding: 12px;
+    border-right: 1px solid #ffffff;
+    text-align: center;
+}
